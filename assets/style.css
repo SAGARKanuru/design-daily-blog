@@ -1,0 +1,95 @@
+:root {
+  --bg: #fbfaf7;
+  --ink: #1d1c1a;
+  --muted: #6b6760;
+  --line: #e6e2da;
+  --accent: #d9480f;
+  --accent-soft: #fff1e8;
+  --card: #ffffff;
+  --code-bg: #0d1117;
+  --measure: 46rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15140f; --ink: #ece9e2; --muted: #a39e93; --line: #2d2b25; --accent: #ff8a4c; --accent-soft: #2a1d14; --card: #1c1b16; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 18px/1.7 "Iowan Old Style", "Charter", Georgia, serif;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+header.site, footer.site, main { max-width: var(--measure); margin: 0 auto; padding: 0 1.25rem; }
+header.site { display: flex; justify-content: space-between; align-items: center; padding-top: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); font-family: system-ui, sans-serif; }
+.brand { font-weight: 800; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; font-size: 1.15rem; }
+.brand::before { content: "◆ "; color: var(--accent); }
+header nav a { margin-left: 1.1rem; font-size: 0.95rem; color: var(--muted); text-decoration: none; }
+header nav a:hover { color: var(--accent); }
+footer.site { margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--muted); font: 0.85rem/1.5 system-ui, sans-serif; }
+
+.hero { padding: 2.5rem 0 1rem; }
+.hero h1 { font: 800 2.4rem/1.1 system-ui, sans-serif; letter-spacing: -0.03em; margin: 0 0 0.6rem; }
+.hero p { color: var(--muted); margin: 0.3rem 0; }
+.progress { font: 0.9rem system-ui, sans-serif; }
+.tomorrow { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 0.6rem 0.9rem; border-radius: 4px; color: var(--ink) !important; font: 0.95rem/1.5 system-ui, sans-serif; }
+
+.cards { list-style: none; padding: 0; margin: 1.5rem 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.3rem; margin-bottom: 1rem; }
+.card h2 { font: 700 1.3rem/1.3 system-ui, sans-serif; margin: 0.25rem 0 0.4rem; letter-spacing: -0.01em; }
+.card h2 a { color: var(--ink); text-decoration: none; }
+.card h2 a:hover { color: var(--accent); }
+.card p { margin: 0; color: var(--muted); font-size: 1rem; }
+
+.meta { font: 0.8rem/1.4 system-ui, sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin: 0; }
+.topic { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 0.1rem 0.6rem; margin-right: 0.4rem; font-weight: 700; }
+
+.post { padding-top: 2rem; }
+.post h1 { font: 800 2.2rem/1.15 system-ui, sans-serif; letter-spacing: -0.03em; margin: 0.6rem 0 0.8rem; }
+.post .lede { font-size: 1.2rem; color: var(--muted); margin-top: 0; }
+.post h2 { font: 750 1.45rem/1.3 system-ui, sans-serif; margin-top: 2.4rem; letter-spacing: -0.015em; }
+.post h3 { font: 700 1.15rem/1.3 system-ui, sans-serif; margin-top: 1.8rem; }
+.post blockquote { margin: 1.5rem 0; padding: 0.8rem 1.1rem; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 4px; }
+.post blockquote p { margin: 0.3rem 0; }
+.post table { border-collapse: collapse; width: 100%; font: 0.92rem/1.5 system-ui, sans-serif; margin: 1.5rem 0; }
+.post th, .post td { border-bottom: 1px solid var(--line); padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+.post th { font-weight: 700; }
+.post :not(pre) > code { font: 0.88em ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: var(--accent-soft); padding: 0.1em 0.35em; border-radius: 4px; }
+
+.codehilite { border-radius: 8px; margin: 1.2rem 0; overflow-x: auto; background: var(--code-bg) !important; }
+.codehilite pre { margin: 0; padding: 1rem 1.1rem; font: 0.84rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: #e6edf3; }
+
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font: 0.95rem/1.4 system-ui, sans-serif; }
+.pager .next { text-align: right; }
+.pager .upcoming { color: var(--muted); }
+
+.roadmap { padding-left: 0; list-style: none; font: 1rem/1.5 system-ui, sans-serif; }
+.roadmap li { padding: 0.4rem 0; border-bottom: 1px dashed var(--line); }
+.roadmap .day { display: inline-block; min-width: 4.5rem; color: var(--muted); font-size: 0.85rem; }
+.roadmap .upcoming { color: var(--muted); }
+main > h2 { font: 750 1.3rem system-ui, sans-serif; margin-top: 2rem; }
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .hero h1, .post h1 { font-size: 1.9rem; }
+  .pager { flex-direction: column; }
+  .pager .next { text-align: left; }
+}
+
+/* ── engagement features ─────────────────────────────── */
+.progress-bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: 1.5rem; overflow: hidden; }
+.progress-bar span { display: block; height: 100%; background: var(--accent); }
+.post .hook { font-size: 1.15rem; border-left: 4px solid var(--accent); padding-left: 1rem; }
+.post h2 { border-top: 1px solid var(--line); padding-top: 1.6rem; }
+.post details { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 1rem; margin: 1rem 0; font: 1rem/1.6 system-ui, sans-serif; }
+.post details summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.post details[open] summary { margin-bottom: 0.5rem; }
+.post pre.diagram, .post .diagram pre { background: var(--accent-soft) !important; color: var(--ink) !important; }
+.share { font: 0.95rem system-ui, sans-serif; color: var(--muted); margin-top: 2.5rem; }
+.share a { margin-left: 0.6rem; font-weight: 600; }
+.cliff { background: var(--accent-soft); border-radius: 8px; padding: 0.9rem 1.1rem; font: 1rem/1.5 system-ui, sans-serif; }
+.follow { margin: 2rem 0; padding: 1.4rem 1.5rem; border-radius: 12px; background: var(--ink); color: var(--bg); font-family: system-ui, sans-serif; }
+.follow h3 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+.follow p { margin: 0 0 1rem; opacity: 0.85; font-size: 0.98rem; line-height: 1.5; }
+.follow .btns { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.btn { display: inline-block; padding: 0.5rem 1rem; border-radius: 999px; background: var(--accent); color: #fff !important; text-decoration: none; font-weight: 700; font-size: 0.92rem; }
+.btn.ghost { background: transparent; border: 1px solid currentColor; color: var(--bg) !important; }

@@ -1,0 +1,25 @@
+# Site settings. Edit these, commit, and the next build picks them up.
+
+title = "Design Daily"
+tagline = "One software design idea a day, learned by building a real food-delivery app in Python."
+author = "Design Daily"
+
+# Full public URL of the site, with no trailing slash. Used only for the RSS feed.
+# GitHub Pages project site: https://<your-username>.github.io/<repo-name>
+base_url = "https://your-username.github.io/design-daily"
+
+# Day 1 of the series goes live on this date. Day N goes live on start_date + (N - 1) days.
+# Change this to restart the series or to pause it, for example to move it a week later.
+start_date = "2026-11-26"
+
+# "Follow us" links shown at the end of every post. Leave any of them "" to hide it.
+newsletter_url = ""        # e.g. a Substack / Buttondown / Mailchimp signup page
+linkedin_url = ""
+x_url = ""
+youtube_url = ""
+github_url = ""
+whatsapp_channel_url = ""
+
+# "Today" is worked out in this timezone, so a post goes live at local midnight.
+# The workflow builds the site at 06:05 IST every day.
+timezone = "Asia/Kolkata"
