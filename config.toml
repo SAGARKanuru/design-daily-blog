@@ -6,11 +6,12 @@ author = "Design Daily"
 
 # Full public URL of the site, with no trailing slash. Used only for the RSS feed.
 # GitHub Pages project site: https://<your-username>.github.io/<repo-name>
-base_url = "https://your-username.github.io/design-daily"
+base_url = "https://sagarkanuru.github.io/design-daily-blog"
+
 
 # Day 1 of the series goes live on this date. Day N goes live on start_date + (N - 1) days.
 # Change this to restart the series or to pause it, for example to move it a week later.
-start_date = "2026-11-26"
+start_date = "2026-10-22"
 
 # "Follow us" links shown at the end of every post. Leave any of them "" to hide it.
 newsletter_url = ""        # e.g. a Substack / Buttondown / Mailchimp signup page
