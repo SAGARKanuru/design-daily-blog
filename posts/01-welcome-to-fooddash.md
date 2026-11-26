@@ -119,6 +119,7 @@ Every new feature touches the same function. Every change risks breaking somethi
 | 27–30 | Domain-Driven Design | Code that doesn't match how the business talks |
 | 31–32 | Event-Driven Architecture | Services that must all be up at once |
 | 33–35 | CQRS & Event Sourcing | Reads and writes fighting over one model; lost history |
+| 36–47 | **Season 2: System Design**: load balancing, API gateway, caching, replication, sharding, HA, DR, rate limiting, circuit breakers, service discovery | One server, one database and one bad night away from an outage |
 
 ## How each post works
 

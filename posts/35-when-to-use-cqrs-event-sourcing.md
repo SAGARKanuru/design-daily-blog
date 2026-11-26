@@ -179,4 +179,4 @@ Pick a system you work on. List its bounded contexts, answer the four questions 
 
 > **Today's takeaway:** Patterns are tools for specific pains, and CQRS and Event Sourcing are the most powerful and the most expensive of them. Decide per bounded context, start at the bottom of the cost ladder, and climb only when a real problem pushes you up.
 
-Thank you for following along for 35 days. 🙏 If this series helped you, **share it with one colleague** who's about to sit through their first design review.
+That's the end of **Season 1: Software Design**. 🎉 Tomorrow, **Season 2: System Design** begins: load balancers, API gateways, Redis caching, replication, sharding, high availability, disaster recovery, rate limiting, circuit breakers and service discovery, all built around the same FoodDash story.
